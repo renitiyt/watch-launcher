@@ -47,6 +47,22 @@
       "nameJa": "F1反応テスト",
       "versionCode": 1,
       "versionName": "1.0"
+    },
+    {
+      "addedAt": "2026-12-24",
+      "category": "Tools",
+      "color": "#FFD60A",
+      "description": "Save your parking floor, zone and space number with a few taps, and see how long ago you parked.",
+      "descriptionJa": "駐車したフロア・ゾーン・番号を数タップで保存し、止めてからの時間も表示します。",
+      "encoding": "base64",
+      "glyph": "🅿️",
+      "icon": "parking",
+      "id": "parking-memo",
+      "moduleUrl": "https://raw.githubusercontent.com/renitiyt/watch-launcher/main/store/parking-memo.html.b64",
+      "name": "Parking Memo",
+      "nameJa": "駐車メモ",
+      "versionCode": 1,
+      "versionName": "1.0"
     }
   ]
 }
